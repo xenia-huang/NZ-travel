@@ -241,7 +241,7 @@ button{touch-action:manipulation}
     <div class="card" id="costcat"></div>
     <div class="sec">明細（已付／已訂）</div>
     <div id="costlist"></div>
-    <div class="mut" style="margin:6px 2px 14px">金額取自行程試算表 $$ 欄；未訂項目（Skyline、酒莊、機場旅館、接送）尚未計入。國際機票總額列在上面，兩人實際怎麼分不寫在這個公開頁面上。</div>
+    <div class="mut" style="margin:6px 2px 14px">金額取自行程試算表 $$ 欄；未訂項目（Skyline、酒莊、接送）尚未計入。最後兩晚飯店是 NZD 付款，台幣金額是估算。國際機票總額列在上面，兩人實際怎麼分不寫在這個公開頁面上。</div>
   </section>
 
   <section class="view" id="v-pack">
@@ -396,15 +396,15 @@ const DAYS=[
  {t:'',k:'food',title:'C1 Espresso',sub:'週一營業到 21:00',c:[-43.534,172.638],u:'https://maps.app.goo.gl/JrU7QgMSYH21FjjG7'},
  {drive:1,min:20,o:'C1 Espresso Christchurch',dq:'GO Rentals, 155 Orchard Road, Christchurch'},
  {t:'21:00',k:'car',title:'GO Rentals 還車',sub:'155 Orchard Road',b:true,c:[-43.49,172.545],q:'GO Rentals 155 Orchard Road Christchurch',info:['夜間還車（已付），依 GO Rentals email 指示','已改期 2/16 07:00 → 2/15 21:00（退款處理中）'],warn:['還車前加滿油','晚上沒接駁：走約 2km／20 分鐘或叫車到機場旅館','會晚到先聯絡 GO Rentals（電話見 email）；逾時可能加收一天＋NZD 250']},
- {t:'住宿',k:'stay',title:'基督城機場旅館',sub:'選步行可到航廈的',b:false,c:[-43.489,172.532]}
+ {t:'住宿',k:'stay',title:'Novotel Christchurch Airport',sub:'30 Dury Road, Christchurch Airport',b:true,c:[-43.489,172.532],q:'Novotel Christchurch Airport',info:['入住 14:00–00:00，退房 11:00 前','不含早餐（另付 NZD 38／人）','2/16 早上走去航廈搭 09:55 國內線'],warn:['2/13 23:59（NZDT）前免費取消，之後收全額','入住要出示附照片證件＋信用卡；刷信用卡加收 1.4%']}
 ]},
 {d:14,date:'2027-02-16',w:'二',title:'基督城 → 奧克蘭',region:'奧克蘭',items:[
  {t:'08:55',k:'walk',title:'步行到基督城機場航廈',sub:'建議 8:55 前到',c:[-43.489,172.532]},
  {t:'09:55',k:'fly',title:'JQ232 基督城 → 奧克蘭',fl:{al:'Jetstar',no:'JQ232',dur:'1h 20m',a:['基督城','CHC','基督城機場','09:55'],z:['奧克蘭','AKL','國內線航站 D','11:15'],bag:'20kg',hand:'只放座位下方',cabin:'前艙座位'},b:true,info:['Jetstar，航站 D','前艙座位','手提只能放座位下方，托運 20kg']},
- {t:'住宿',k:'stay',title:'奧克蘭機場附近',b:false,info:['2/17 12:20 起飛，住機場附近']}
+ {t:'住宿',k:'stay',title:'Pullman Auckland Airport',sub:'37 Tom Pearce Drive, Auckland Airport',b:true,c:[-37.005,174.785],q:'Pullman Auckland Airport',info:['入住 14:00 起，退房 11:00 前','含早餐'],warn:['不可退款、不可改日期','入住時刷 NZD 100 押金，退房後 7 天內退回']}
 ]},
 {d:15,date:'2027-02-17',w:'三',title:'回家',region:'奧克蘭 → 台北',items:[
- {t:'09:30',k:'info',title:'抵達奧克蘭國際航廈'},
+ {t:'09:30',k:'info',title:'Pullman 退房 → 抵達奧克蘭國際航廈'},
  {t:'12:20',k:'fly',title:'NZ77 奧克蘭 → 台北',fl:{al:'紐西蘭航空',no:'NZ77',dur:'11h 15m',a:['奧克蘭','AKL','奧克蘭國際航廈','12:20'],z:['台北桃園','TPE','桃園國際機場 T2','18:35'],bag:'2×23kg',cabin:'Skycouch'},b:true,info:['Skycouch，每人托運 2×23kg','線上報到：起飛前 24 小時開放'],warn:['報到截止 10:50','行李托運截止 11:20']},
  {t:'18:35',k:'home',title:'抵達桃機，回家！'},
  {t:'',k:'car',title:'機場接送',b:false}
@@ -502,8 +502,8 @@ const SPOTS={
 13:[{at:'Astro',title:'約翰山 Astro Café',text:'約翰山（Mount John）上有坎特伯里大學天文台，Astro Café 可俯瞰整個蒂卡波湖。上山需付道路費（見行程）；廚房 14:00 收、咖啡廳開到 15:00，早上經過剛好。',img:'mount-john.jpg'},
 {at:'Cleavers',title:'Cleavers Corner Gastro Pub',text:'Cleavers Corner Gastro Pub 是阿什伯頓的一間酒吧餐廳。這天從蒂卡波開往基督城，會在這裡吃晚餐。',img:'cleavers-corner.jpg'},
 {at:'C1 Espresso',title:'C1 Espresso',text:'C1 Espresso 是基督城頗有名的咖啡館，行程上寫週一開到 21:00。這天 21:00 前要還車，時間會很緊。',img:'c1-espresso.jpg'},
-{at:'基督城機場旅館',title:'基督城 Christchurch',text:'南島最大城市，有「花園城市」之稱，雅芳河（Avon River）和植物園是市區最輕鬆的散步處。這天行程很緊，傍晚要趕到機場 21:00 前還車，只能路過、不宜再排景點。',img:'christchurch.jpg'}],
-14:[{at:'奧克蘭機場附近',title:'奧克蘭 Auckland',text:'紐西蘭最大城市，海港與天空塔是市區最一眼能認出的景色。JQ232 約 11:15 抵達，隔天中午才起飛；若改住市區，下午可以去維多利亞碼頭或坐渡輪到 Devonport。目前住宿寫的是機場附近，尚未預訂。',img:'auckland.jpg'}]
+{at:'Novotel Christchurch Airport',title:'基督城 Christchurch',text:'南島最大城市，有「花園城市」之稱，雅芳河（Avon River）和植物園是市區最輕鬆的散步處。這天行程很緊，傍晚要趕到機場 21:00 前還車，只能路過、不宜再排景點。',img:'christchurch.jpg'}],
+14:[{at:'Pullman Auckland Airport',title:'奧克蘭 Auckland',text:'紐西蘭最大城市，海港與天空塔是市區最一眼能認出的景色。JQ232 約 11:15 抵達，晚上住機場的 Pullman，隔天中午搭 NZ77 回台北。',img:'auckland.jpg'}]
 };
 function flightCard(f){return `<div class="fc"><div class="fh"><span class="fi">✈️</span><b>${f.al}</b><span class="fno">${f.no}</span><span class="fdur">⏱ ${f.dur}</span></div>
  <div class="fr"><div><span class="ftag">起飛</span><div class="fcode">${f.a[0]} <em>${f.a[1]}</em></div><div class="fap">${f.a[2]}</div><div class="ftm">${f.a[3]}</div></div>
@@ -591,7 +591,7 @@ if(0)document.querySelectorAll('nav.tab button').forEach(b=>b.onclick=()=>{docum
 
 const COSTS=[['國際機票 NZ78/NZ77（來回）','機票',169354,1],['Jetstar JQ299 奧克蘭→皇后鎮','機票',6034,2],['Jetstar JQ232 基督城→奧克蘭','機票',5730,14],
 ['GO Rentals RAV4（11 天）','租車',57619,2],
-['皇后鎮 Airbnb 3 晚','住宿',30535,2],['Manapouri Cottage','住宿',6284,5],['Annies on Milford','住宿',5822,6],['Wanaka Riverside 2 晚','住宿',15834,7],['Franz Josef Oasis','住宿',7817,9],['Gibbs Guesthouse','住宿',10165,10],['Simons Hill','住宿',17890,11],['Omahau Down','住宿',14305,12],
+['皇后鎮 Airbnb 3 晚','住宿',30535,2],['Manapouri Cottage','住宿',6284,5],['Annies on Milford','住宿',5822,6],['Wanaka Riverside 2 晚','住宿',15834,7],['Franz Josef Oasis','住宿',7817,9],['Gibbs Guesthouse','住宿',10165,10],['Simons Hill','住宿',17890,11],['Omahau Down','住宿',14305,12],['Novotel 基督城機場','住宿',12192,13],['Pullman 奧克蘭機場','住宿',9388,14],
 ['Glenorchy 騎馬','活動',15337,4],['Shotover Jet','活動',7424,4],['Onsen 泡湯','活動',3363,4],['螢火蟲洞','活動',5641,5],['米佛峽灣小船','活動',7515,6],['瓦納卡跳傘','活動',29760,8],['冰川直升機健行','活動',34231,10],['變色龍觀星','活動',4804,11]];
 const nt=v=>'NT$'+Math.round(v).toLocaleString('en-US');
 function renderCost(){const tot=COSTS.reduce((a,c)=>a+c[2],0);
