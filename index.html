@@ -396,7 +396,7 @@ const DAYS=[
  {t:'',k:'food',title:'C1 Espresso',sub:'週一營業到 21:00',c:[-43.534,172.638],u:'https://maps.app.goo.gl/JrU7QgMSYH21FjjG7'},
  {drive:1,min:20,o:'C1 Espresso Christchurch',dq:'GO Rentals, 155 Orchard Road, Christchurch'},
  {t:'21:00',k:'car',title:'GO Rentals 還車',sub:'155 Orchard Road',b:true,c:[-43.49,172.545],q:'GO Rentals 155 Orchard Road Christchurch',info:['夜間還車（已付），依 GO Rentals email 指示','已改期 2/16 07:00 → 2/15 21:00（退款處理中）'],warn:['還車前加滿油','晚上沒接駁：走約 2km／20 分鐘或叫車到機場旅館','會晚到先聯絡 GO Rentals（電話見 email）；逾時可能加收一天＋NZD 250']},
- {t:'住宿',k:'stay',title:'Novotel Christchurch Airport',sub:'30 Dury Road, Christchurch Airport',b:true,c:[-43.489,172.532],q:'Novotel Christchurch Airport',info:['入住 14:00–00:00，退房 11:00 前','不含早餐（另付 NZD 38／人）','2/16 早上走去航廈搭 09:55 國內線'],warn:['2/13 23:59（NZDT）前免費取消，之後收全額','入住要出示附照片證件＋信用卡；刷信用卡加收 1.4%']}
+ {t:'住宿',k:'stay',title:'Novotel Christchurch Airport',sub:'30 Dury Road, Christchurch Airport',b:true,c:[-43.489,172.532],q:'Novotel Christchurch Airport',info:['入住 14:00–00:00，退房 11:00 前','含早餐','2/16 早上走去航廈搭 09:55 國內線'],warn:['不可退款、不可改日期','入住要出示附照片證件＋信用卡；刷信用卡加收 1.4%']}
 ]},
 {d:14,date:'2027-02-16',w:'二',title:'基督城 → 奧克蘭',region:'奧克蘭',items:[
  {t:'08:55',k:'walk',title:'步行到基督城機場航廈',sub:'建議 8:55 前到',c:[-43.489,172.532]},
@@ -591,7 +591,7 @@ if(0)document.querySelectorAll('nav.tab button').forEach(b=>b.onclick=()=>{docum
 
 const COSTS=[['國際機票 NZ78/NZ77（來回）','機票',169354,1],['Jetstar JQ299 奧克蘭→皇后鎮','機票',6034,2],['Jetstar JQ232 基督城→奧克蘭','機票',5730,14],
 ['GO Rentals RAV4（11 天）','租車',57619,2],
-['皇后鎮 Airbnb 3 晚','住宿',30535,2],['Manapouri Cottage','住宿',6284,5],['Annies on Milford','住宿',5822,6],['Wanaka Riverside 2 晚','住宿',15834,7],['Franz Josef Oasis','住宿',7817,9],['Gibbs Guesthouse','住宿',10165,10],['Simons Hill','住宿',17890,11],['Omahau Down','住宿',14305,12],['Novotel 基督城機場','住宿',12192,13],['Pullman 奧克蘭機場','住宿',9388,14],
+['皇后鎮 Airbnb 3 晚','住宿',30535,2],['Manapouri Cottage','住宿',6284,5],['Annies on Milford','住宿',5822,6],['Wanaka Riverside 2 晚','住宿',15834,7],['Franz Josef Oasis','住宿',7817,9],['Gibbs Guesthouse','住宿',10165,10],['Simons Hill','住宿',17890,11],['Omahau Down','住宿',14305,12],['Novotel 基督城機場','住宿',12155,13],['Pullman 奧克蘭機場','住宿',9388,14],
 ['Glenorchy 騎馬','活動',15337,4],['Shotover Jet','活動',7424,4],['Onsen 泡湯','活動',3363,4],['螢火蟲洞','活動',5641,5],['米佛峽灣小船','活動',7515,6],['瓦納卡跳傘','活動',29760,8],['冰川直升機健行','活動',34231,10],['變色龍觀星','活動',4804,11]];
 const nt=v=>'NT$'+Math.round(v).toLocaleString('en-US');
 function renderCost(){const tot=COSTS.reduce((a,c)=>a+c[2],0);
